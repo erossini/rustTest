@@ -1,0 +1,2 @@
+# rustTest
+Experiment with Rust
